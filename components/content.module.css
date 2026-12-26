@@ -777,9 +777,9 @@
 .typewriter h1 {
   font-family: monospace;
   overflow: hidden; /* Ensures the content is not revealed until the animation */
-  border-right: .15em solid orange; /* The typwriter cursor */
+  border-right: .15em solid #64ffda; /* The typewriter cursor */
   white-space: nowrap; /* Keeps the content on a single line */
-  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  width: fit-content;
   letter-spacing: .15em; /* Adjust as needed */
   animation: 
     typing 3.5s steps(30, end),
@@ -795,7 +795,7 @@
 /* The typewriter cursor effect */
 @keyframes blink-caret {
   from, to { border-color: transparent }
-  50% { border-color: orange }
+  50% { border-color: #64ffda }
 }
 
 /* Responsive layout adjustments */
@@ -837,8 +837,18 @@
       grid-template-columns: 1fr; /* Full-width for smaller screens */
   }
 
-  .styledFeature .projectImage {
-      display: none; /* Hide image on smaller screens */
+  .styledFeature .projectImage,
+  .styledFeature:nth-of-type(2n + 1) .projectImage {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      transform: none;
+  }
+
+  .styledFeature .projectContent,
+  .styledFeature:nth-of-type(2n + 1) .projectContent {
+      grid-row: 2;
+      grid-column: 1 / -1;
+      margin-bottom: 40px;
   }
 
   .styledFeature .projectDescription {
@@ -927,5 +937,45 @@
 @media (max-width: 480px) {
   .heroTagline {
     border-radius: 16px;
+  }
+}
+
+/* Keep section headings clear of the fixed header when jumping from the nav. */
+.contentRoot section {
+  scroll-margin-top: 100px;
+}
+.contentRoot a:focus-visible {
+  outline: 2px solid #64ffda;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .typewriter h1 {
+    animation: none;
+    border-right: 0;
+  }
+  .experienceItem,
+  .styledProject .projectInner,
+  .styledFeature .projectImage,
+  .styledFeature .projectContent,
+  .aboutStyledPic .wrapper {
+    transition: none;
+  }
+}
+
+.styledProjectsFeatured .styledFeature {
+  margin-bottom: 80px;
+}
+.heroStyledHeroSection p.heroTagline {
+  max-width: 100%;
+}
+@media (max-width: 768px) {
+  .styledProjectsFeatured .styledFeature {
+    margin-bottom: 30px;
+  }
+}
+/* Long headings must wrap on phones instead of widening the page. */
+@media (max-width: 480px) {
+  .numberedHeading {
+    white-space: normal;
   }
 }

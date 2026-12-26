@@ -77,7 +77,7 @@ export default function Header() {
                 rel="noopener"
                 onClick={closeMenu}
               >
-                Resume
+                Résumé
               </a>
             </li>
           </ol>
