@@ -43,7 +43,7 @@
     <text x="90" y="160" fill="#ccd6f6" font-size="15">then reasons over it with a LangGraph tool-calling agent.</text>
   </g>
 
-  <g transform="translate(90,460)" font-family="Roboto Mono, SF Mono, monospace" font-size="13" fill="#8892b0">
+  <g transform="translate(90,530)" font-family="Roboto Mono, SF Mono, monospace" font-size="13" fill="#8892b0">
     <text x="0" y="0">LangChain</text>
     <text x="110" y="0">LangGraph</text>
     <text x="230" y="0">Pinecone</text>

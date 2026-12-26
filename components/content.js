@@ -26,53 +26,19 @@ export default function Content() {
           </div>
           <div  style={{transitionDelay: '400ms'}}>
             <p>
-              I build secure, scalable backend systems and the platforms that
-              let AI agents act safely inside enterprise software.
-              <br/>
-              <br/>
-              I&rsquo;m a Senior Member of Technical Staff at Salesforce, working
-              across enterprise access management, Java and Python backend
-              services, AI agent orchestration, MCP integrations, and
-              permission-aware tool execution with human approval. See the
-              &nbsp;
-              <a href="#experience" className={styles.anchor}>
-                Experience
-              </a> section for details.
-              <br/>
-              <br/>
-              My engineering interests are distributed systems, PostgreSQL,
-              developer infrastructure, and reliable execution layers for AI
-              agents. Before Salesforce I worked on playback reliability at &nbsp;
-              <a
-                href="https://hotstar.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.anchor}
-              >
-                Disney+ Hotstar
-              </a>, fintech journeys at &nbsp;
-              <a
-                href="https://makemytrip.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.anchor}
-              >
-                MakeMyTrip
-              </a>, and platform tooling at &nbsp;
-              <a
-                href="https://autorabit.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.anchor}
-              >
-                AutoRABIT
-              </a>. I also contribute to &nbsp;
-              <a href="https://github.com/shaka-project/shaka-player"
-              target="_blank"
-              rel="noopener noreferrer"
-              className= {styles.anchor}>
-                Shaka Player
-              </a>, Google&rsquo;s open-source DASH/HLS player.
+              I build secure backend systems and the platforms that let AI
+              agents act safely inside enterprise software: permission-aware
+              tools, human approval, and evaluations that catch regressions.
+            </p>
+            <p>
+              Previously at{" "}
+              <a href="https://hotstar.com/" target="_blank" rel="noopener noreferrer" className={styles.anchor}>Disney+ Hotstar</a>,{" "}
+              <a href="https://makemytrip.com/" target="_blank" rel="noopener noreferrer" className={styles.anchor}>MakeMyTrip</a> and{" "}
+              <a href="https://autorabit.com/" target="_blank" rel="noopener noreferrer" className={styles.anchor}>AutoRABIT</a>. Open-source
+              contributor to{" "}
+              <a href="https://github.com/shaka-project/shaka-player" target="_blank" rel="noopener noreferrer" className={styles.anchor}>Shaka Player</a> and
+              the{" "}
+              <a href="https://github.com/supabase/mcp" target="_blank" rel="noopener noreferrer" className={styles.anchor}>Supabase MCP server</a>.
             </p>
           </div>
           <div style={{ transitionDelay: '450ms' }}>
@@ -103,19 +69,19 @@ export default function Content() {
                   Salesforce.
                 </p>
                 <p>
-                  Most of my work is the execution layer around the model:
-                  turning a natural-language request into a plan grounded in
-                  real enterprise metadata, then running it through tools that
+                  Most of my work is the execution layer around the model. A
+                  request in plain language becomes a plan grounded in real
+                  enterprise metadata, and that plan runs through tools that
                   respect the requester&rsquo;s permissions and stop for human
-                  approval when they should. Authorization decisions live in
-                  deterministic code, not in a prompt.
+                  approval. Authorization decisions live in deterministic
+                  code, not in a prompt.
                 </p>
                 <p>
-                  I started on the frontend (design systems, performance work,
-                  and video playback), and that still shapes how I build
-                  platforms other engineers can use. These days I spend most of
-                  my time on backend services, PostgreSQL, and making agent
-                  workflows testable and safe to operate.
+                  I started on the frontend (design systems, performance and
+                  video playback), and it still shapes how I build platforms
+                  that other engineers can use. My current interests are
+                  distributed systems, PostgreSQL and reliable execution for
+                  AI agents.
                 </p>
                 <p>
                   Technologies I work with regularly:
@@ -172,7 +138,7 @@ export default function Content() {
                 </h3>
                 <p className={styles.experienceMeta}>Bengaluru, India</p>
               </div>
-              <p className={styles.experienceRange}>Dec 2024 — Present</p>
+              <p className={styles.experienceRange}>Dec 2024 – Present</p>
             </div>
             <p className={styles.experienceIntro}>
               Backend and AI-platform work for enterprise access management:
@@ -198,59 +164,34 @@ export default function Content() {
             </ul>
             <ul className={styles.experienceList}>
               <li>
-                Designed, built and deployed five production AI agent
-                workflows for enterprise access management, cutting a process
-                that took ~60 days of manual work to ~5 days of self-serve
-                execution (~92% faster).
+                Designed, built and deployed five production AI agent workflows for enterprise access management, cutting a ~60-day manual process to ~5 days of self-serve execution (~92% faster).
               </li>
               <li>
-                Extended the in-house Agentforce platform with a
-                retrieval-to-action layer: natural-language requests retrieve
-                versioned Skills, enterprise metadata grounds the plan, and
-                permission-aware tools execute structured operations. 10+
-                teams now self-serve on it.
+                Extended the in-house Agentforce platform with a retrieval-to-action layer (versioned Skills, metadata-grounded plans, permission-aware tools) that 10+ teams now self-serve on.
               </li>
               <li>
-                Authored the MCP server that exposes eight enterprise
-                capabilities to agents, with structured tool contracts,
-                explicit failure semantics and permission-aware execution.
+                Shipped a Slack agent adopted by 150+ people across 8 teams, mostly non-engineers. Privileged operations run only under the requester&rsquo;s own permissions, behind human approval.
               </li>
               <li>
-                Shipped a Slack agent adopted by 150+ people across 8 teams,
-                mostly non-engineers. Privileged operations run only under the
-                requester&rsquo;s own permissions and behind human approval.
+                Built governed Metadata and Tooling API integrations for roles, groups, queues, sharing rules and access policies, with authorization kept in deterministic code, reducing misconfigured access requests by ~35%.
               </li>
               <li>
-                Built governed Metadata API and Tooling API integrations across
-                roles, groups, queues, sharing rules and access policies, with
-                schema validation and authorization decisions kept in
-                deterministic code, reducing misconfigured access requests by
-                ~35%.
+                Authored the MCP server that exposes eight enterprise capabilities to agents, with structured tool contracts, explicit failure semantics and permission-aware execution.
               </li>
               <li>
-                Built Java services on PostgreSQL for role and queue access
-                summaries, restriction rules and public-group membership
-                queries, plus field-level security checks.
+                Built the agent evaluation and regression framework: checks on retrieval, tool selection and permissions, an LLM judge with a written rubric, and safety cases that must pass on every change.
               </li>
               <li>
-                Built the agent evaluation and regression framework: behavioral
-                checks on retrieval, tool selection and permissions, an LLM
-                judge with a written rubric and pass thresholds, and
-                permission safety cases that must pass on every change.
+                Built Java services on PostgreSQL for role and queue access summaries, restriction rules, public-group membership and field-level security checks.
               </li>
               <li>
-                Migrated five workflows from a legacy V1 retrieval-driven
-                architecture to the redesigned V2 platform, consolidating 20+
-                prompts, permissions, tool definitions and structured outputs.
+                Ran agent services on AWS with Docker and Kubernetes; event-driven integrations improved throughput by ~40%.
               </li>
               <li>
-                Deployed and operated agent services on AWS with Docker and
-                Kubernetes; event-driven integrations decoupled workflows from
-                downstream systems, improving throughput by ~40%.
+                Migrated five workflows to the redesigned V2 platform, consolidating 20+ prompts, permissions, tool definitions and structured outputs.
               </li>
               <li>
-                Mentor 5+ engineers and contractors through code and design
-                reviews.
+                Mentor 5+ engineers and contractors through code and design reviews.
               </li>
             </ul>
           </div>
@@ -265,7 +206,7 @@ export default function Content() {
                   Bengaluru, Karnataka, India · Remote
                 </p>
               </div>
-              <p className={styles.experienceRange}>Jan 2023 — Dec 2024</p>
+              <p className={styles.experienceRange}>Jan 2023 – Dec 2024</p>
             </div>
             <p className={styles.experienceIntro}>
               Player team, web and living-room (TV) platforms: playback
@@ -341,7 +282,7 @@ export default function Content() {
                   Bengaluru, Karnataka, India · Hybrid
                 </p>
               </div>
-              <p className={styles.experienceRange}>Jun 2022 — Jan 2023</p>
+              <p className={styles.experienceRange}>Jun 2022 – Jan 2023</p>
             </div>
             <p className={styles.experienceIntro}>
               Contributed to TripMoney, building web and mobile fintech
@@ -368,7 +309,7 @@ export default function Content() {
                 Azure and blob storage.
               </li>
               <li>
-                Led frontend performance improvements — reduced LCP, FCP, and
+                Led frontend performance work that reduced LCP, FCP, and
                 TTFB across devices.
               </li>
               <li>
@@ -392,7 +333,7 @@ export default function Content() {
                   Hyderabad, Telangana, India · On-site
                 </p>
               </div>
-              <p className={styles.experienceRange}>Sep 2020 — Jun 2022</p>
+              <p className={styles.experienceRange}>Sep 2020 – Jun 2022</p>
             </div>
             <p className={styles.experienceIntro}>
               Platform tooling, integrations and reusable UI systems for
@@ -453,25 +394,13 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      A LangGraph agent that diagnoses GitHub issues with cited
-                      evidence and never writes to GitHub without an
-                      independent review and explicit human approval. The
-                      approval pause is a LangGraph <code>interrupt()</code>{" "}
-                      checkpointed in PostgreSQL and resumable from a later
-                      request. Execution refuses to run without a recorded
-                      approval, the only write tools are comment and label, and
-                      writes run under the signed-in user&rsquo;s own GitHub
-                      token with a retry-safe write ledger. A 13-check
-                      safety-gate suite runs in GitHub Actions on every pull
-                      request. Try the &nbsp;
-                      <a
-                        href="https://resolveflow-web-officialbidishas-projects.vercel.app"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.anchor}
-                      >
-                        live demo
-                      </a>.
+                      An agent that diagnoses GitHub issues with cited evidence
+                      and never writes to GitHub without an independent review
+                      and your approval. The approval pause is checkpointed in
+                      PostgreSQL, writes use your own GitHub token through a
+                      retry-safe ledger, and CI runs 13 safety checks on every
+                      pull request. Try the{" "}
+                      <a href="https://resolveflow-web-officialbidishas-projects.vercel.app" target="_blank" rel="noopener noreferrer" className={styles.anchor}>live demo</a>.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
@@ -528,7 +457,7 @@ export default function Content() {
                   <img
                     decoding="async"
                     src="/images/resolveflow.jpg"
-                    alt="ResolveFlow — pending human approval screen"
+                    alt="ResolveFlow – approval screen"
                     style={{objectFit: 'cover', opacity: 1, height: 'auto', width: '100%'}}
                   />
                 </a>
@@ -554,7 +483,7 @@ export default function Content() {
                       answers questions about the LangChain docs, built with a
                       Streamlit chat UI on top of a LangGraph tool-calling
                       agent that retrieves grounded context from a Pinecone
-                      vector store. Part of my &nbsp;
+                      vector store. Part of my{" "}
                       <a
                         href="https://github.com/officialbidisha/Langchain-In-Depth"
                         target="_blank"
@@ -562,7 +491,7 @@ export default function Content() {
                         className={styles.anchor}
                       >
                         LangChain deep-dive repo
-                      </a>. Try the &nbsp;
+                      </a>. Try the{" "}
                       <a
                         href="https://langchain-in-depth-digfvqjd6fgs49fnttew3f.streamlit.app/"
                         target="_blank"
@@ -647,8 +576,7 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      A clone of Google with search facilities and a random
-                      image search, built with Next.js.
+                      A Google search clone with random image search, built with Next.js.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
@@ -710,19 +638,7 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      This project provides the feature of flight booking to the
-                      user. The user can book flights, and filter based on
-                      location, duration, price of flight, airline and whether
-                      the flight has one stop or is it non stop. This project is
-                      available on &nbsp;
-                      <a
-                        href="https://officialbidisha.github.io/FlyM/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.anchor}
-                      >
-                        FlyM
-                      </a>.
+                      Flight search and booking, with filters for location, duration, price, airline and number of stops.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
@@ -787,21 +703,10 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      This project aims to provide a clone of slack. Individual
-                      messages, chat rooms and creation of channel are some of
-                      the features provided in this. The project is available on &nbsp;
-                      <a
-                        href="https://officialbidisha.github.io/Slack-Clone/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.anchor}
-                      >
-                        Slack Clone
-                      </a>.
+                      A Slack-style chat app where you can create channels and rooms and send messages.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
-                    <li>VS Code</li>
                     <li>React</li>
                     <li>Firebase</li>
                     <li>Material UI</li>
@@ -860,22 +765,10 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      This project aims to provide a clone of jira dashboard. It
-                      is enriched with features like user selection, filter
-                      based on keyword, member addition, issue edition and so
-                      on. The project is available on
-                      <a
-                        href="https://github.com/officialbidisha/KanbanUI"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.anchor}
-                      >
-                        Jira Clone
-                      </a>
+                      A Jira-style board with user selection, keyword filters, member management and issue editing.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
-                    <li>VS Code</li>
                     <li>Angular</li>
                     <li>Spring Boot</li>
                     <li>MongoDB Atlas</li>
@@ -941,22 +834,10 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      The project aims to show a statistical record in tabular
-                      as well as graphical format of COVID-19 effected patients
-                      per country. It shows the record of affected, deceased and
-                      recovered patients, available on
-                      <a
-                        href="https://officialbidisha.github.io/CovidTracker/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.anchor}
-                      >
-                        CovidTracker
-                      </a>
+                      COVID-19 affected, recovered and deceased counts by country, shown as tables and charts.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
-                    <li>VS Code</li>
                     <li>Angular</li>
                     <li>RxJs</li>
                     <li>Bootstrap</li>
@@ -1025,23 +906,12 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      A web app that mocks food-ordering app, and deals with the
-                      ordering of food items, adding them on cart, and handling
-                      cart data using state management, available at &nbsp;
-                      <a
-                        href="https://officialbidisha.github.io/MealMarathon/"
-                        rel="noopener noreferrer"
-                        target="_blank"
-                        className={styles.anchor}
-                      >
-                        ReactMeals
-                      </a> &nbsp;
+                      A food-ordering app mock: browse meals, add them to a cart and manage cart state.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
                     <li>React</li>
                     <li>Firebase</li>
-                    <li>VS Code</li>
                     <li>Redux</li>
                   </ul>
                   <div className={styles.projectLinks}>
@@ -1102,25 +972,12 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p>
-                      An application that shows the summary of a github user,
-                      displaying their public repositories, weekly contribution
-                      - commits, addition, deletion, avaialble at &nbsp;
-                      <a
-                        href="https://officialbidisha.github.io/Git-Guide/"
-                        rel="noopener noreferrer"
-                        target="_blank"
-                        className={styles.anchor}
-                      >
-                        GitGuide
-                      </a>
-                      &nbsp;
-                      It also handles error scenarios and loading state.
+                      A summary of any GitHub user: public repositories and weekly commits, additions and deletions, with loading and error states.
                     </p>
                   </div>
                   <ul className={styles.projectTechList}>
                     <li>Angular</li>
-                    <li>Github</li>
-                    <li>VS Code</li>
+                    <li>GitHub API</li>
                     <li>NgRx</li>
                   </ul>
                   <div className={styles.projectLinks}>
@@ -1165,11 +1022,75 @@ export default function Content() {
           </ul>
         </section>
         <section className={styles.otherProjects} id="smallprojects">
-          <h2 className={styles.sectionStyle}
-          >
+          <h2 className={styles.numberedHeading}>
             Other Noteworthy Projects
           </h2>
           <ul className={styles.projectsGrid}>
+            <li
+              className={`${styles.styledProject} ${styles.sectionStyle}`}
+            >
+              <div className={styles.projectInner}>
+                <header>
+                  <div className={styles.projectTop}>
+                    <div className={styles.folder}>
+                      <Image
+                        src="/images/icons8-folder.svg"
+                        width={25}
+                        height={25}
+                        alt=""
+                        style={{filter:'unset'}}
+                      />
+                    </div>
+                    <div className={styles.projectLinks}>
+                      <a
+                        href="https://github.com/supabase/mcp"
+                        aria-label="Open source: Supabase MCP server on GitHub"
+                        className={`${styles.external} ${styles.anchor}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <Image
+                          src="/images/icons8-share-3.svg"
+                          width={22}
+                          height={22}
+                          alt=""
+                          style={{
+                            marginTop: '-4px',
+                            filter: 'unset'
+                          }}
+                        />
+                      </a>
+                    </div>
+                  </div>
+                  <h3 className={styles.projectTitle}>
+                    <a
+                      href="https://github.com/supabase/mcp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`${styles.otherProjectA} ${styles.anchor}`}
+                    >
+                      Open source: Supabase MCP server
+                    </a>
+                  </h3>
+                  <div className={styles.projectDescription}>
+                    <p className={styles.descriptionProject}>
+                      Merged upstream: an optional schemas parameter for
+                      TypeScript type generation (
+                      <a href="https://github.com/supabase/mcp/pull/592" target="_blank" rel="noopener noreferrer" className={styles.anchor}>#592</a>),
+                      and fixes to notebook row limits and error messages (
+                      <a href="https://github.com/supabase/mcp/pull/593" target="_blank" rel="noopener noreferrer" className={styles.anchor}>#593</a>).
+                    </p>
+                  </div>
+                </header>
+                <footer>
+                  <ul className={styles.projectTechList}>
+                    <li>TypeScript</li>
+                    <li>MCP</li>
+                    <li>PostgreSQL</li>
+                  </ul>
+                </footer>
+              </div>
+            </li>
             <li
               className={`${styles.styledProject} ${styles.sectionStyle}`}
             >
@@ -1348,9 +1269,8 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p className={styles.descriptionProject}>
-                      A web application used to submit assignments, view notice
-                      and see study materials. Helps in maintaining distant
-                      learning and periodical assessment of student performance.
+                      Submit assignments, read notices and access study material.
+                      Built to support distance learning and periodic assessment.
                     </p>
                   </div>
                 </header>
@@ -1412,9 +1332,9 @@ export default function Content() {
                   </h3>
                   <div className={styles.projectDescription}>
                     <p className={styles.descriptionProject}>
-                      Maintaining education organisation level library
-                      management system that accomodates separate accessibility
-                      for admin and students.
+                      A library management system for an
+                      educational institution that gives admins and students separate
+                      access.
                     </p>
                   </div>
                 </header>
@@ -1473,12 +1393,12 @@ export default function Content() {
                       rel="noopener noreferrer"
                       className={`${styles.otherProjectA} ${styles.anchor}`}
                     >
-                      Todo Mockup using pure HTML, CSS.
+                      Todo Mockup
                     </a>
                   </h3>
                   <div className={styles.projectDescription}>
                     <p className={styles.descriptionProject}>
-                      A Mockup design implemented using HTML, SCSS.
+                      A to-do app design mockup built with HTML and SCSS.
                     </p>
                   </div>
                 </header>
@@ -1486,7 +1406,7 @@ export default function Content() {
                   <ul className={styles.projectTechList}>
                     <li>HTML</li>
                     <li>SCSS</li>
-                    <li>Visual Studio Code</li>
+                    
                   </ul>
                 </footer>
               </div>
